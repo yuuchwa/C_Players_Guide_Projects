@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Level_16_Chest_Lock", "Level_16_Chest_Lock.csproj", "{ACDE528F-B06B-429C-83F0-701962331586}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACDE528F-B06B-429C-83F0-701962331586}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACDE528F-B06B-429C-83F0-701962331586}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACDE528F-B06B-429C-83F0-701962331586}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACDE528F-B06B-429C-83F0-701962331586}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA3767B8-2DCB-492D-B9C2-CD8EA434CE0B}
+	EndGlobalSection
+EndGlobal
